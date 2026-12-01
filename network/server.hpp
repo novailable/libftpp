@@ -7,7 +7,7 @@
 #include <poll.h>
 #include <vector>
 
-#include "thread_safe_iostream.hpp"
+#include "../iostream/thread_safe_iostream.hpp"
 #include "message.hpp"
 #include "fd.hpp"
 

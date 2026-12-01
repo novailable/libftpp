@@ -9,7 +9,7 @@
 #include <exception>
 #include <utility>
 
-#include "thread_safe_iostream.hpp"
+#include "../iostream/thread_safe_iostream.hpp"
 
 class   PersistentWorker
 {

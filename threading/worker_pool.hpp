@@ -8,7 +8,7 @@
 #include <vector>
 
 #include "thread_safe_queue.hpp"
-#include "thread_safe_iostream.hpp"
+#include "../iostream/thread_safe_iostream.hpp"
 
 class	WorkerPool
 {

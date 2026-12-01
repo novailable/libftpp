@@ -1,6 +1,7 @@
 #include "message.hpp"
+#include <iostream>
 
-Message::Message() : _type(0) {};
+Message::Message() : _type(0) { std::cout << "Message created" << std::endl;};
 
 Message::Message(int type) : _type(type) {};
 

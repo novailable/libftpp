@@ -1,7 +1,7 @@
 #ifndef MEMENTO_HPP
 #define MEMENTO_HPP
 
-#include "data_buffer.hpp"
+#include "../data_structures/data_buffer.hpp"
 
 class   Memento
 {
